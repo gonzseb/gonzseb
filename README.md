@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://sebastian-gonzalez-masis.vercel.app"><img src="banner.svg" alt="Sebastián González Masis. Software that ships. From Costa Rica." width="100%"/></a>
+  <a href="https://sebastian-gonzalez-masis.vercel.app"><img src="banner.svg" alt="Sebastián González Masis. Software that ships. Code that lasts." width="100%"/></a>
 </p>
 
 <p align="center">
